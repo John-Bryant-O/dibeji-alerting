@@ -30,7 +30,7 @@ def query_loki_errors():
         f"{LOKI_URL}/loki/api/v1/query_range",
         auth=(LOKI_USER, LOKI_API_KEY),
         params={
-            "query": '{container=~".+"} |= "GET /metrics"',
+            "query": '{container=~".+"} |= "500" |= "error"',
             "start": str(start_ns),
             "end": str(now_ns),
             "limit": 10
