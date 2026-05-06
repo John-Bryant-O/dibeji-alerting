@@ -11,7 +11,12 @@ LOKI_API_KEY = os.environ["GRAFANA_CLOUD_API_KEY"]
 
 resend.api_key = os.environ["RESEND_API_KEY"]
 ALERT_FROM = "Dibeji Alerts <onboarding@resend.dev>"
-ALERT_TO = [os.environ["ALERT_EMAIL_CJ"], os.environ["ALERT_EMAIL_JASON"]]
+ALERT_TO = [
+    os.environ["ALERT_EMAIL_CJ"],
+    os.environ["ALERT_EMAIL_CJ_WORK"],
+    os.environ["ALERT_EMAIL_JASON"],
+    os.environ["ALERT_EMAIL_JASON_WORK"],
+]
 
 CHECK_INTERVAL_SECONDS = 60
 COOLDOWN_MINUTES = 30
